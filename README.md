@@ -160,4 +160,4 @@ Para reproduzir o projeto em outro ambiente, é necessário ter Python 3.9 ou su
 
 ## Autor
 
-Alex Santos · [GitHub](https://github.com/alexsantoswe)
+Alexsandro Nogueira · [GitHub](https://github.com/alexsantoswe)

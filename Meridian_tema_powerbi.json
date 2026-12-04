@@ -1,0 +1,32 @@
+{
+  "name": "Meridian",
+  "dataColors": ["#2F5D8A", "#0F766E", "#94A3B8", "#B91C1C", "#B45309", "#1F2A44", "#5EAAA8", "#CBD5E1"],
+  "background": "#FFFFFF",
+  "foreground": "#1F2A44",
+  "tableAccent": "#1F2A44",
+  "good": "#0F766E",
+  "neutral": "#B45309",
+  "bad": "#B91C1C",
+  "maximum": "#2F5D8A",
+  "center": "#CBD5E1",
+  "minimum": "#B91C1C",
+  "textClasses": {
+    "callout": { "fontSize": 28, "fontFace": "Segoe UI Semibold", "color": "#1F2A44" },
+    "title": { "fontSize": 12, "fontFace": "Segoe UI Semibold", "color": "#1F2A44" },
+    "header": { "fontSize": 12, "fontFace": "Segoe UI Semibold", "color": "#1F2A44" },
+    "label": { "fontSize": 10, "fontFace": "Segoe UI", "color": "#475569" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#FFFFFF" } }, "transparency": 0 }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#E2E8F0" } }, "radius": 6 }]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#F1F5F9" } }, "transparency": 0 }]
+      }
+    }
+  }
+}
